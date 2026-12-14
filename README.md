@@ -10,7 +10,7 @@ NuwaSDK and NuwaSDKExample allow use on every language\market.
 * Project setting : check Use legacy android.support library
 
 # `Nuwa SDK`
-Newest Nuwa SDK：2.1.1.00
+Newest Nuwa SDK：2.1.0.08
 
 # `Support Robot Product`
 Robot Generation 1 
